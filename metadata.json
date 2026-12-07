@@ -1,0 +1,8 @@
+{
+  "name": "سورپرایز کادو",
+  "description": "پیش‌نمایش فروشگاه اینترنتی سورپرایز کادو— فروش و سفارش‌سازی انواع هدیه و کادو",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
